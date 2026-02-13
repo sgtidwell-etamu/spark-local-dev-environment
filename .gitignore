@@ -1,0 +1,20 @@
+# VS Code
+.vscode/
+
+# Dev Containers
+.devcontainer/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Docker
+docker-data/

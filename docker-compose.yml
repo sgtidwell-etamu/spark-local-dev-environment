@@ -1,0 +1,12 @@
+services:
+  spark-pyspark:
+    build: .
+    container_name: spark-pyspark
+    user: "root"
+    volumes:
+      - ./workspace:/workspace
+    ports:
+      - "4040:4040"
+      - "8888:8888"
+      
+    command: ["bash", "-lc", "sleep infinity"]
